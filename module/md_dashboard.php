@@ -82,7 +82,7 @@
                 </div>
                 <div class="card-body">
                     <p class="lead">
-                        Repositori ini telah dibersihkan dari query dan logika APAR/Hydrant/Report sebelumnya. Sekarang repositori ini berfungsi sebagai <strong>Starter Kit PHP Native</strong> yang siap Anda gunakan untuk membangun aplikasi baru.
+                        Repositori ini telah dibersihkan dari query dan logika sebelumnya. Sekarang repositori ini berfungsi sebagai <strong>Starter Kit PHP Native</strong> yang siap Anda gunakan untuk membangun aplikasi baru.
                     </p>
                     <hr>
                     <div class="row g-4">

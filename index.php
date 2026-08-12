@@ -50,6 +50,7 @@ include("components/fragments/head.php");
 
                 $routes = [
                     'dashboard' => 'module/md_dashboard.php',
+                    'profile' => 'module/md_profile.php',
                 ];
 
                 if (array_key_exists($page, $routes)) {
